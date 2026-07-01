@@ -128,4 +128,4 @@ neural-network-wildfire-intensity-prediction/
 NASA FIRMS data is publicly available; please cite NASA FIRMS / MODIS when redistributing. The full 94 MB raw archive CSV is excluded (see [`data/DATA_NOTES.md`](data/DATA_NOTES.md)); the model reproduces from `cleaned_data.xlsx`.
 
 ## Credits
-Project and paper by **Amine El Aruk** and **Abdullah Tümer** (Necmettin Erbakan University). No license file is included yet — add one before allowing reuse.
+Project and paper by **Amine El Aruk**. No license file is included yet — add one before allowing reuse.
